@@ -4,11 +4,10 @@ This page defines the standard way to write SQLAlchemy ORM models in this projec
 
 ## Table of Contents
 1. [File Structure](#file-structure)
-2. [Using `__init__.py` for clean Imports](#using-__init__py-for-clean-imports)
-3. [Model Template](#model-template)
-4. [Field Guidelines](#field-guidelines)
-5. [Relationships](#relationships) 
-6. [Checklist](#checklist)
+2. [Model Template](#model-template)
+3. [Field Guidelines](#field-guidelines)
+4. [Relationships](#relationships) 
+5. [Checklist](#checklist)
 
 ---
 
@@ -36,13 +35,6 @@ app/
 ```
 
 **One model per file** (except related models that are tightly coupled).
-
----
-##  Using `__init__.py` for clean Imports
-Why should we add our files to the `__init__.py` file?
--   **Centralized**: All exports defined in one place
--   **Clean imports**: Routes import from top-level package
--   **Refactoring**: Move models between files without breaking imports
 
 ---
 
