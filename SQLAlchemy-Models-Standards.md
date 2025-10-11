@@ -42,8 +42,6 @@ app/
 Why should we add our files to the `__init__.py` file?
 -   **Centralized**: All exports defined in one place
 -   **Clean imports**: Routes import from top-level package
--   **Circular imports solved**: `__init__.py` runs first, breaking circular dependencies
--   **Forward references**: Can use string references in type hints without `TYPE_CHECKING`
 -   **Refactoring**: Move models between files without breaking imports
 
 ---
