@@ -8,8 +8,7 @@ This page defines the standard way to write SQLAlchemy ORM models in this projec
 3. [Model Template](#model-template)
 4. [Field Guidelines](#field-guidelines)
 5. [Relationships](#relationships) 
-6. [Imports & Organization](#imports--organization)
-7. [Checklist](#checklist)
+6. [Checklist](#checklist)
 
 ---
 
