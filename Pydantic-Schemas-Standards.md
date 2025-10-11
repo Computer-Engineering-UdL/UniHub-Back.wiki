@@ -1,15 +1,15 @@
+
 # Pydantic Schemas Standards
 
 This page defines the standard way to write Pydantic schemas for API validation and serialization.
 
 ## Table of Contents
 1. [File Structure](#file-structure)
-2. [Using `__init__.py` for clean Imports](#using-__init__py-for-clean-imports)
-3. [Schema Template](#schema-template)
-4. [Schema Types](#schema-types)
-5. [Field Validation](#field-validation)
-6. [Configuration](#configuration)
-7. [Example](#example)
+2. [Schema Template](#schema-template)
+3. [Schema Types](#schema-types)
+4. [Field Validation](#field-validation)
+5. [Configuration](#configuration)
+6. [Example](#example)
 
 ---
 
@@ -30,15 +30,6 @@ app/
 ```
 
 **One schema file per model** with multiple schema classes inside.
-
----
-
-##  Using `__init__.py` for clean Imports
-Why should we add our files to the `__init__.py` file?
--   **Centralized**: All exports defined in one place
--   **Clean imports**: Routes import from top-level package
--   **Refactoring**: Move models between files without breaking imports
-
 
 ## Schema Template
 
