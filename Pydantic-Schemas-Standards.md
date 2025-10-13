@@ -46,7 +46,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 class YourModelBase(BaseModel):
     """Base schema with common fields for Create/Update schemas."""
     name: str = Field(min_length=1, max_length=100)
-    description: str | None = Field(None, max_length=500)
+    description: Optional[str] = Field(None, max_length=500)
     status: str = "active"
 
 
@@ -63,9 +63,9 @@ class YourModelCreate(YourModelBase):
 # ==========================================
 class YourModelUpdate(BaseModel):
     """Schema for updating a record via PATCH request. All fields optional."""
-    name: str | None = Field(None, min_length=1, max_length=100)
-    description: str | None = Field(None, max_length=500)
-    status: str | None = None
+    name: Optional[str] = Field(None, min_length=1, max_length=100)
+    description: Optional[str] = Field(None, max_length=500)
+    status: Optional[str] = None
     
     model_config = ConfigDict(from_attributes=True)
 
@@ -140,8 +140,8 @@ class UserCreate(UserBase):
 
 ```python
 class UserUpdate(BaseModel):
-    username: str | None = Field(None, min_length=1, max_length=50)
-    email: str | None = None
+    username: Optional[str] = Field(None, min_length=1, max_length=50)
+    email: Optional[str] = None
 ```
 
 ### 4. Read Schema
@@ -194,8 +194,6 @@ class UserDetail(UserRead):
 
 ### Common Validators
 
-Use `Type | None` instead of `Optional[Type]` for consistency with SQLAlchemy 2.0 syntax.
-
 ```python
 # String validation
 username: str = Field(min_length=1, max_length=50)
@@ -206,8 +204,8 @@ price: float = Field(gt=0)
 
 # Optional fields
 name: str
-nickname: str | None = None
-bio: str | None = Field(None, max_length=500)
+nickname: Optional[str] = None
+bio: Optional[str] = Field(None, max_length=500)
 
 # With descriptions
 is_active: bool = Field(default=True, description="Whether user is active")
