@@ -6,11 +6,10 @@
 
 - Project setup
 - Log-In
-- Basic sginup
+- Basic signup
 - Room listings
 - Admin panel
 - Profile page
-
 
 ## Positive Aspects
 
@@ -35,7 +34,7 @@
 
 ## Next Sprint (preview)
 
-**Priority:
+**Priority**:
 - Channels
 - Rooms detail page
 - Mobile export
