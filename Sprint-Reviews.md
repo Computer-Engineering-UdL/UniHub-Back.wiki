@@ -14,13 +14,13 @@
 ## Positive Aspects
 
 - Scope: we chose the right things to do.
-- Priorities
+- We correctly prioritized the tasks that were needed to be done beforehand.
 - Good environment management and project configuration.
 
 ## Improvement Aspects
 
 - Missing communication that led to duplicated work or useless work.
-- Not enough interest from people
+- Not enough interest from people.
 - Test more of the application in order to find missing features or bugs.
 - We rushed everything into the last moment. Improve on planning.
 
