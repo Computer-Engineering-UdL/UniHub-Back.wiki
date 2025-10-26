@@ -1,9 +1,15 @@
 # Sprint 1 Review
 
-**Dates:** <start>–<end> | **PO:** Carles S. | **SM:** Aniol S.
+**Dates:** 23/09/2025–21/10/2025 | **PO:** Carles S. | **SM:** Aniol S.
 
 ## Sprint Goal
-- <1–2 lines>
+
+- Project setup
+- Log-In
+- Basic sginup
+- Room listings
+- Admin panel
+- Profile page
 
 
 ## Positive Aspects
@@ -31,6 +37,7 @@
 
 **Priority:
 - Channels
+- Rooms detail page
 - Mobile export
 - Register onboarding and improve signup
 - Bug fixing
