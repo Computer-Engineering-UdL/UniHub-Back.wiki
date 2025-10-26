@@ -5,10 +5,6 @@
 ## Sprint Goal
 - <1–2 lines>
 
-## Planned vs Delivered
-| ID | Title | Planned | Delivered | Notes |
-|---:|-------|:------:|:--------:|-------|
-| #123 | <item> | Yes | No | <why> |
 
 ## Positive Aspects
 
@@ -29,11 +25,19 @@
 - Improve on the feedback part.
 - Do one more meeting at the weekend, since we need to improve on communication.
 - Improve on consistent work, instead of working hard one single day.
+- Be more precise at time registration.
 
 ## Next Sprint (preview)
-| Goal draft | Candidate items | Risks/Deps |
-|------------|------------------|------------|
-| <1 line> | #123, #456 | <brief> |
+
+**Priority:
+- Channels
+- Mobile export
+- Register onboarding and improve signup
+- Bug fixing
+
+**Secondary**:
+- Messages
+- Home page
 
 ## Next Product Owner and Scrum Master
 - Product Owner: Jerzy
