@@ -48,3 +48,46 @@
 ## Next Product Owner and Scrum Master
 - Product Owner: Jerzy
 - Scrum Master: Matias
+
+
+# Sprint 2 Review
+
+**Date:** 24/11/2025 | **PO:** Jerzy | **SM:** Matias Nicolas M.
+
+## Sprint Goal
+
+- Channels
+- Rooms detail page
+- Mobile export
+- Register onboarding and improve signup
+- Bug fixing
+- Messages
+- Home page
+
+## Positive Aspects
+
+- 
+
+## Improvement Aspects
+
+
+## New methodologies and proposals
+
+- Write into a channel what it's been doing.
+- Improve on the feedback part.
+- Do one more meeting at the weekend, since we need to improve on communication.
+- Improve on consistent work, instead of working hard one single day.
+- Be more precise at time registration.
+
+## Next Sprint (preview)
+
+**Priority**:
+- 
+
+**Secondary**:
+- 
+
+## Next Product Owner and Scrum Master
+- Product Owner: Jerzy
+- Scrum Master: Matias
+
