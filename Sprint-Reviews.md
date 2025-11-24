@@ -66,28 +66,35 @@
 
 ## Positive Aspects
 
-- 
+- Accomplished developing most of the features.
 
 ## Improvement Aspects
 
+- Work distribution: make the issues smaller.
+- Missing team management.
+- Improve the compromise with the team.
 
 ## New methodologies and proposals
 
-- Write into a channel what it's been doing.
-- Improve on the feedback part.
-- Do one more meeting at the weekend, since we need to improve on communication.
-- Improve on consistent work, instead of working hard one single day.
-- Be more precise at time registration.
+- Carles will be the next scrum master in order to fix the lack of team management.
+- Be more aware of the job that is missing to be done, and take some action on it. Improve communication.
+- Small goals for each week.
+- Start doing the documentation early and have feedback.
 
 ## Next Sprint (preview)
 
 **Priority**:
-- 
+- Change to carrousel forms on create announcement (UniRoom)
+- Implement Home Page
+- Finish Onboarding
+- Admin dashboard
+- Implement UniJobs
+- Finish implementation of messages
+- Add [SonarQube](https://www.sonarsource.com/products/sonarqube/server/)
 
 **Secondary**:
-- 
+- UniItems
 
 ## Next Product Owner and Scrum Master
-- Product Owner: Jerzy
-- Scrum Master: Matias
-
+- Product Owner: Cesar
+- Scrum Master: Carles S.
